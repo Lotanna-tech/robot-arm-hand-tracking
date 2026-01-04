@@ -1,0 +1,4 @@
+*.hex
+*.elf
+.vscode/browse.vc.db*
+__pycache__/
